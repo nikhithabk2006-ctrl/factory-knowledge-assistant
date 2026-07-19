@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Motor Overload",
+    "keywords": [
+      "motor overload",
+      "overload",
+      "motor trip",
+      "over current",
+      "motor stopped"
+    ],
+    "description": "The motor has drawn current above its rated limit and the protection relay has tripped to prevent damage.",
+    "causes": [
+      "Mechanical overload",
+      "Bearing failure",
+      "High process load",
+      "Incorrect motor sizing",
+      "Phase imbalance"
+    ],
+    "solution": [
+      "Reduce the mechanical load",
+      "Check bearings and coupling",
+      "Measure motor current",
+      "Inspect power supply phases",
+      "Reset overload relay after fixing the issue"
+    ]
+  },
+  {
+    "name": "High Temperature",
+    "keywords": [
+      "high temperature",
+      "temperature high",
+      "over temperature",
+      "hot",
+      "heat alarm"
+    ],
+    "description": "Equipment temperature has exceeded the configured safety limit.",
+    "causes": [
+      "Cooling fan failure",
+      "Blocked ventilation",
+      "Heavy continuous operation",
+      "High ambient temperature"
+    ],
+    "solution": [
+      "Check cooling fan operation",
+      "Clean air filters and vents",
+      "Allow equipment to cool",
+      "Inspect temperature sensor"
+    ]
+  },
+  {
+    "name": "Low Pressure",
+    "keywords": [
+      "low pressure",
+      "pressure low",
+      "pressure alarm",
+      "air pressure",
+      "hydraulic pressure"
+    ],
+    "description": "The system pressure has fallen below the minimum operating limit.",
+    "causes": [
+      "Pump failure",
+      "Air leak",
+      "Hydraulic leak",
+      "Blocked filter",
+      "Low fluid level"
+    ],
+    "solution": [
+      "Inspect the pump",
+      "Check for leaks",
+      "Replace clogged filters",
+      "Refill hydraulic fluid",
+      "Verify pressure sensor calibration"
+    ]
+  },
+  {
+    "name": "Emergency Stop Activated",
+    "keywords": [
+      "emergency stop",
+      "e-stop",
+      "estop",
+      "machine stopped",
+      "emergency"
+    ],
+    "description": "The emergency stop circuit has been activated, preventing machine operation.",
+    "causes": [
+      "Emergency stop button pressed",
+      "Safety relay fault",
+      "Broken safety circuit",
+      "Door interlock activated"
+    ],
+    "solution": [
+      "Release the emergency stop button",
+      "Check all safety switches",
+      "Inspect the safety relay",
+      "Reset the control system after confirming safety"
+    ]
+  },
+  {
+    "name": "Low Lubrication",
+    "keywords": [
+      "lubrication",
+      "low oil",
+      "oil level",
+      "grease",
+      "lubricant"
+    ],
+    "description": "The lubrication level is below the required operating level.",
+    "causes": [
+      "Oil leakage",
+      "Empty lubricant reservoir",
+      "Blocked lubrication line"
+    ],
+    "solution": [
+      "Refill lubricant",
+      "Repair oil leaks",
+      "Clean lubrication lines",
+      "Verify lubrication pump operation"
+    ]
+  }
+]

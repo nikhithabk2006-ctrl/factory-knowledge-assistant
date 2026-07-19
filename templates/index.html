@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Factory Knowledge Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>🏭 FKA</h2>
+    <ul>
+      <li>🏠 Dashboard</li>
+      <li>🔍 Alarm Search</li>
+      <li>📚 SOP Library</li>
+      <li>📄 Incident History</li>
+      <li>📊 Analytics</li>
+      <li>⚙ Settings</li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <header>
+      <h1>🏭 Factory Knowledge Assistant</h1>
+      <p>AI-Powered SOP, Troubleshooting & Incident Retrieval</p>
+    </header>
+    <button onclick="toggleTheme()" class="theme-btn">
+🌙 Dark Mode
+    </button>
+
+    <section class="stats">
+      <div class="card">
+        <h2>120</h2>
+        <p>Total SOPs</p>
+      </div>
+      <div class="card">
+        <h2>350</h2>
+        <p>Past Incidents</p>
+      </div>
+      <div class="card">
+        <h2>12</h2>
+        <p>Active Alarms</p>
+      </div>
+      <div class="card">
+        <h2>Online</h2>
+        <p>System Status</p>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <h2>🔍 Search Machine Alarm</h2>
+      <div class="search-box">
+        <input
+          id="alarmInput"
+          type="text"
+          placeholder="Enter alarm name (e.g. Motor Overheating)"
+        />
+        <button onclick="searchAlarm()">Search</button>
+      </div>
+      <hr>
+
+<h2>📷 AI Machine Image Analyzer</h2>
+
+<div class="search-box">
+
+    <input
+        type="file"
+        id="imageInput"
+        accept="image/*"
+    >
+
+    <button onclick="uploadImage()">
+        Analyze Image
+    </button>
+
+</div>
+    </section>
+    
+
+    <section class="quick-alarms">
+      <h2>⚠ Quick Alarm Access</h2>
+      <div class="alarm-buttons">
+        <button onclick="fillAlarm('motor overheating')">Motor Overheating</button>
+        <button onclick="fillAlarm('hydraulic pressure low')">Hydraulic Pressure Low</button>
+        <button onclick="fillAlarm('bearing failure')">Bearing Failure</button>
+        <button onclick="fillAlarm('belt slippage')">Belt Slippage</button>
+      </div>
+    </section>
+      <h2>📋 Results</h2>
+      <div class="result-card" id="result">
+        No alarm searched yet.
+      </div>
+    </section>
+
+    <section class="incidents">
+      <h2>📄 Recent Incidents</h2>
+      <ul>
+        <li>INC001 - Motor Overheating</li>
+        <li>INC002 - Hydraulic Pressure Low</li>
+        <li>INC003 - Bearing Failure</li>
+        <li>INC004 - Belt Slippage</li>
+      </ul>
+    </section>
+
+    <section class="notes-section">
+      <h2>📝 Operator Notes / Incident Logging</h2>
+
+      <div class="notes-form">
+        <input type="text" id="noteAlarm" placeholder="Alarm name" />
+        <input type="text" id="operatorNote" placeholder="Enter maintenance / operator note" />
+
+        <select id="noteStatus">
+          <option value="Open">Open</option>
+          <option value="In Progress">In Progress</option>
+          <option value="Resolved">Resolved</option>
+        </select>
+
+        <button type="button" onclick="saveNote()">Save Note</button>
+      </div>
+
+      <div id="notesList" class="notes-list"></div>
+    </section>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
